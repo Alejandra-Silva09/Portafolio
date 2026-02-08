@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FFF9F5; /* soft cream background */
+  overflow-x: hidden;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.bg-mesh {
+  background-color: #FFF9F5;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(350, 40%, 90%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(30, 30%, 95%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(350, 40%, 90%, 1) 0, transparent 50%);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
